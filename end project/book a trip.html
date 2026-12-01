@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Trip — Skesh Travels &amp; Tours | Craft Your Pearl of Africa Adventure</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<!-- ============== HEADER / HERO ============== -->
+ <section class="Header">
+  <div class="header-bg" style="background-image:url('images/Queen Elizabeth.jpg')"></div>
+        
+<nav>
+    <a href="index.html" class="logo-text"><img src="images/skesh-logo.webp" alt="Skesh Travels &amp; Tours – Sketch it. We arrange it"></a>
+
+    <div class="nav-links" id="navLinks">
+        <i class="far fa-times-circle"
+           onclick="hideMenu()"></i>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="culture.html">Culture & Heritage</a></li>
+            <li><a href="book%20a%20trip.html" class="active">Book a Trip</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        
+    </div>
+
+    <i class="fas fa-bars"
+       onclick="showMenu()"></i>
+</nav>
+
+
+  <div class="text-box">
+    
+    <h1>Book Your Ugandan Adventure</h1>
+    <p>From misty gorilla treks in Bwindi to roaring falls on the Nile — craft a journey that's authentically, unforgettably yours.</p>
+    <a href="#wizard" class="hero-btn"><i class="fas fa-route"></i> &nbsp;Start Booking</a>
+  </div>
+</section>
+
+<!-- ============== QUICK SEARCH ============== -->
+<div class="search-wrap">
+  <form class="search-card" id="quickSearch" onsubmit="return false">
+    <div class="search-field">
+      <label>Destination</label>
+      <div class="field-val">
+        <i class="fas fa-map-marker-alt"></i>
+        <select id="qsDest">
+          <option>Anywhere in Uganda</option>
+          <option>Bwindi Impenetrable Forest</option>
+          <option>Murchison Falls NP</option>
+          <option>Queen Elizabeth NP</option>
+          <option>Kidepo Valley NP</option>
+          <option>Kibale Forest</option>
+          <option>Jinja &amp; Source of the Nile</option>
+          <option>Lake Mburo NP</option>
+          <option>Rwenzori Mountains</option>
+        </select>
+      </div>
+    </div>
+    <div class="search-field">
+      <label>Check In</label>
+      <div class="field-val">
+        <i class="far fa-calendar"></i>
+        <input type="date" id="qsFrom">
+      </div>
+    </div>
+    <div class="search-field">
+      <label>Check Out</label>
+      <div class="field-val">
+        <i class="far fa-calendar"></i>
+        <input type="date" id="qsTo">
+      </div>
+    </div>
+    <div class="search-field">
+      <label>Travelers</label>
+      <div class="field-val">
+        <i class="fas fa-users"></i>
+        <select id="qsPax">
+          <option>1 Traveler</option>
+          <option>2 Travelers</option>
+          <option>3 Travelers</option>
+          <option>4 Travelers</option>
+          <option>5+ Travelers</option>
+        </select>
+      </div>
+    </div>
+    <button class="search-btn" type="submit" onclick="handleQuickSearch()">
+      <i class="fas fa-search"></i> Search
+    </button>
+  </form>
+
+  <div class="quick-chips">
+    <span class="chip active"><i class="fas fa-mountain"></i>All Tours</span>
+    <span class="chip"><i class="fas fa-paw"></i>Gorilla Trekking</span>
+    <span class="chip"><i class="fas fa-binoculars"></i>Wildlife Safari</span>
+    <span class="chip"><i class="fas fa-water"></i>Nile Adventure</span>
+    <span class="chip"><i class="fas fa-mountain-sun"></i>Rwenzori Hike</span>
+    <span class="chip"><i class="fas fa-people-group"></i>Cultural Tours</span>
+  </div>
+</div>
+
+<!-- ============== TRUST STRIP ============== -->
+<div class="trust-strip">
+  <div class="inner">
+    <div class="ts-item"><i class="fas fa-leaf"></i><b>Responsible Travel</b> — community-first</div>
+  </div>
+</div>
+
+<!-- ============== TRIP PACKAGES ============== -->
+<section id="packages" class="fade-in">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">Curated Experiences</span>
+      <h2 class="section-title">Handpicked Ugandan Journeys</h2>
+      <p class="section-sub">Each itinerary is crafted by our local specialists and refined over a decade of traveler feedback. Choose your adventure — every trip can be customized.</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All Tours</button>
+      <button class="filter-btn" data-filter="gorilla">Gorilla Trekking</button>
+      <button class="filter-btn" data-filter="safari">Wildlife Safaris</button>
+      <button class="filter-btn" data-filter="adventure">Adventure</button>
+      <button class="filter-btn" data-filter="cultural">Cultural</button>
+    </div>
+
+    <div class="pkg-grid" id="pkgGrid">
+      <!-- Card 1 -->
+      <div class="pkg-card" data-cat="gorilla">
+        <div class="pkg-img">
+          <img src="images/gorilla 2.jpg" alt="Gorilla trekking">
+          <span class="pkg-badge bestseller">Best Seller</span>
+          <span class="pkg-fav"><i class="far fa-heart"></i></span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span class="duration"><i class="far fa-clock"></i>3 Days / 2 Nights</span>
+            <span class="pkg-rating">★★★★★ <span>(412)</span></span>
+          </div>
+          <h3 class="pkg-title">Bwindi Gorilla Encounter</h3>
+          <ul class="pkg-highlights">
+            <li>Permit &amp; park fees included</li>
+            <li>Up-close with a mountain gorilla family</li>
+            <li>Batwa cultural experience</li>
+            <li>Lodge stays with full board</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="pkg-price">
+              <span class="from">From</span>
+              <span class="amount">$1,490</span>
+              <span class="unit">/ person</span>
+            </div>
+            <a href="#wizard" class="pkg-book-btn" onclick="preselectTrip('gorilla')">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="pkg-card" data-cat="safari">
+        <div class="pkg-img">
+          <img src="images/Murchion Falls.jpg" alt="Murchison Falls safari">
+          <span class="pkg-badge sellout">Likely to Sell Out</span>
+          <span class="pkg-fav"><i class="far fa-heart"></i></span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span class="duration"><i class="far fa-clock"></i>4 Days / 3 Nights</span>
+            <span class="pkg-rating">★★★★★ <span>(328)</span></span>
+          </div>
+          <h3 class="pkg-title">Murchison Falls Safari</h3>
+          <ul class="pkg-highlights">
+            <li>Game drive &amp; Nile boat cruise</li>
+            <li>Big Five — lions, elephants, buffalo</li>
+            <li>Hike to the top of the falls</li>
+            <li>Comfortable safari lodge</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="pkg-price">
+              <span class="from">From</span>
+              <span class="amount">$980</span>
+              <span class="unit">/ person</span>
+            </div>
+            <a href="#wizard" class="pkg-book-btn" onclick="preselectTrip('safari')">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="pkg-card" data-cat="adventure">
+        <div class="pkg-img">
+          <img src="images/nile ad.jpg" alt="Nile rafting">
+          <span class="pkg-badge">Adrenaline</span>
+          <span class="pkg-fav"><i class="far fa-heart"></i></span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span class="duration"><i class="far fa-clock"></i>2 Days / 1 Night</span>
+            <span class="pkg-rating">★★★★☆ <span>(256)</span></span>
+          </div>
+          <h3 class="pkg-title">Jinja Nile Adventure</h3>
+          <ul class="pkg-highlights">
+            <li>Grade-5 white-water rafting</li>
+            <li>Bungee jump over the Nile</li>
+            <li>Visit Source of the Nile</li>
+            <li>Riverside lodge stay</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="pkg-price">
+              <span class="from">From</span>
+              <span class="amount">$420</span>
+              <span class="unit">/ person</span>
+            </div>
+            <a href="#wizard" class="pkg-book-btn" onclick="preselectTrip('adventure')">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+ 
+
+      <!-- Card 5 -->
+      <div class="pkg-card" data-cat="safari">
+        <div class="pkg-img">
+          <img src="images/Queen Elizabeth.jpg" alt="Queen Elizabeth NP">
+          <span class="pkg-badge">Wildlife</span>
+          <span class="pkg-fav"><i class="far fa-heart"></i></span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span class="duration"><i class="far fa-clock"></i>5 Days / 4 Nights</span>
+            <span class="pkg-rating">★★★★★ <span>(301)</span></span>
+          </div>
+          <h3 class="pkg-title">Queen Elizabeth &amp; Tree Lions</h3>
+          <ul class="pkg-highlights">
+            <li>Ishasha tree-climbing lions</li>
+            <li>Kazinga Channel boat safari</li>
+            <li>Chimpanzee tracking in Kyambura</li>
+            <li>Crater lakes scenic drive</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="pkg-price">
+              <span class="from">From</span>
+              <span class="amount">$1,290</span>
+              <span class="unit">/ person</span>
+            </div>
+            <a href="#wizard" class="pkg-book-btn" onclick="preselectTrip('safari')">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="pkg-card" data-cat="adventure">
+        <div class="pkg-img">
+          <img src="images/Rwenzori.jpg" alt="Rwenzori mountains">
+          <span class="pkg-badge">Challenge</span>
+          <span class="pkg-fav"><i class="far fa-heart"></i></span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span class="duration"><i class="far fa-clock"></i>7 Days / 6 Nights</span>
+            <span class="pkg-rating">★★★★☆ <span>(98)</span></span>
+          </div>
+          <h3 class="pkg-title">Rwenzori Mountains Trek</h3>
+          <ul class="pkg-highlights">
+            <li>Hike to Margherita Peak (5,109m)</li>
+            <li>Glaciers &amp; alpine valleys</li>
+            <li>Expert mountain guides</li>
+            <li>All hut accommodation</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="pkg-price">
+              <span class="from">From</span>
+              <span class="amount">$1,890</span>
+              <span class="unit">/ person</span>
+            </div>
+            <a href="#wizard" class="pkg-book-btn" onclick="preselectTrip('adventure')">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="pkg-card" data-cat="cultural">
+        <div class="pkg-img">
+          <img src="images/buganda kingdom.jpg" alt="Cultural experience">
+          <span class="pkg-badge">Authentic</span>
+          <span class="pkg-fav"><i class="far fa-heart"></i></span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span class="duration"><i class="far fa-clock"></i>3 Days / 2 Nights</span>
+            <span class="pkg-rating">★★★★★ <span>(167)</span></span>
+          </div>
+          <h3 class="pkg-title">Buganda Kingdom &amp; Communities</h3>
+          <ul class="pkg-highlights">
+            <li>Kasubi Royal Tombs &amp; Kabaka's Palace</li>
+            <li>Traditional cooking &amp; drumming</li>
+            <li>Homestay with local family</li>
+            <li>Craft market &amp; artisans</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="pkg-price">
+              <span class="from">From</span>
+              <span class="amount">$360</span>
+              <span class="unit">/ person</span>
+            </div>
+            <a href="#wizard" class="pkg-book-btn" onclick="preselectTrip('cultural')">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="pkg-card" data-cat="safari">
+        <div class="pkg-img">
+          <img src="images/kidepo.jpg" alt="Kidepo Valley">
+          <span class="pkg-badge sellout">Off the Beaten Path</span>
+          <span class="pkg-fav"><i class="far fa-heart"></i></span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span class="duration"><i class="far fa-clock"></i>6 Days / 5 Nights</span>
+            <span class="pkg-rating">★★★★★ <span>(142)</span></span>
+          </div>
+          <h3 class="pkg-title">Kidepo Wilderness Expedition</h3>
+          <ul class="pkg-highlights">
+            <li>Remote savannah &amp; 77 mammal species</li>
+            <li>Karamojong village visit</li>
+            <li>Buffalo &amp; cheetah sightings</li>
+            <li>Apoka Safari Lodge stay</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="pkg-price">
+              <span class="from">From</span>
+              <span class="amount">$2,180</span>
+              <span class="unit">/ person</span>
+            </div>
+            <a href="#wizard" class="pkg-book-btn" onclick="preselectTrip('safari')">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== BOOKING WIZARD ============== -->
+<section id="wizard" class="fade-in">
+  <div class="section-head">
+    
+    <h2 class="section-title">Plan Your Journey in Minutes</h2>
+    <p class="section-sub">No deposit required to inquire. Our specialists will confirm availability as soon as possible and tailor every detail to your wishes.</p>
+  </div>
+
+  <div class="wizard-card">
+    <div class="wizard-head">
+      <h3><i class="fas fa-suitcase-rolling" style="color:var(--gold-light);margin-right:8px"></i>Build Your Ugandan Adventure</h3>
+      <div class="wizard-progress" id="progress">
+        <div class="step-dot active" data-step="1"><div class="num">1</div><div class="lbl">Trip Type</div></div>
+        <div class="step-dot" data-step="2"><div class="num">2</div><div class="lbl">Dates &amp; Travelers</div></div>
+        <div class="step-dot" data-step="3"><div class="num">3</div><div class="lbl">Add-ons</div></div>
+        <div class="step-dot" data-step="4"><div class="num">4</div><div class="lbl">Review</div></div>
+      </div>
+    </div>
+
+    <div class="wizard-body">
+      <!-- Success message -->
+      <div class="wizard-success" id="successMsg">
+        <div class="check-circle"><i class="fas fa-check"></i></div>
+        <h3>Inquiry Sent Successfully!</h3>
+        <p>Thank you for choosing Skesh Travels &amp; Tours. Our specialist will email you as soon as possible with availability, a tailored itinerary, and a secure payment link. Karibu Uganda — we can't wait to host you!</p>
+        <a href="#packages" class="hero-btn" onclick="resetWizard()">Browse More Tours</a>
+      </div>
+
+      <!-- STEP 1 -->
+      <div class="step-panel active" id="step1">
+        <h3 class="step-title">What kind of adventure calls you?</h3>
+        <p class="step-desc">Pick the experience that excites you most — every trip is fully customizable in the next steps.</p>
+        <div class="trip-type-grid">
+          <div class="trip-type" data-trip="gorilla" data-price="1490" data-days="3">
+            <i class="fas fa-paw"></i>
+            <h4>Gorilla Trekking</h4>
+            <p>Bwindi &amp; Mgahinga</p>
+            <span class="price-from">From $1,490 · 3 days</span>
+          </div>
+          <div class="trip-type" data-trip="safari" data-price="980" data-days="4">
+            <i class="fas fa-binoculars"></i>
+            <h4>Wildlife Safari</h4>
+            <p>Murchison, Queen Elizabeth, Kidepo</p>
+            <span class="price-from">From $980 · 4 days</span>
+          </div>
+          <div class="trip-type" data-trip="adventure" data-price="420" data-days="2">
+            <i class="fas fa-water"></i>
+            <h4>Nile Adventure</h4>
+            <p>Rafting, bungee, Jinja</p>
+            <span class="price-from">From $420 · 2 days</span>
+          </div>
+          <div class="trip-type" data-trip="hike" data-price="1890" data-days="7">
+            <i class="fas fa-mountain-sun"></i>
+            <h4>Rwenzori Hike</h4>
+            <p>Mountains of the Moon</p>
+            <span class="price-from">From $1,890 · 7 days</span>
+          </div>
+          <div class="trip-type" data-trip="cultural" data-price="360" data-days="3">
+            <i class="fas fa-people-group"></i>
+            <h4>Cultural Tour</h4>
+            <p>Kingdoms, communities, homestays</p>
+            <span class="price-from">From $360 · 3 days</span>
+          </div>
+          <div class="trip-type" data-trip="custom" data-price="0" data-days="0">
+            <i class="fas fa-wand-magic-sparkles"></i>
+            <h4>Custom Journey</h4>
+            <p>Tell us your dream trip</p>
+            <span class="price-from">Tailor-made quote</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="step-panel" id="step2">
+        <h3 class="step-title">When &amp; with whom?</h3>
+        <p class="step-desc">Choose your travel dates and group size. Flexible? Just pick an approximate date — we'll work with you.</p>
+        <div class="form-grid">
+          <div class="form-group">
+            <label><i class="far fa-calendar"></i>Preferred Start Date</label>
+            <input type="date" class="form-control" id="startDate">
+          </div>
+          <div class="form-group">
+            <label><i class="far fa-calendar-check"></i>Flexible with Dates?</label>
+            <select class="form-control" id="dateFlex">
+              <option>Exact dates</option>
+              <option>+/- 3 days</option>
+              <option>+/- 7 days</option>
+              <option>+/- 14 days</option>
+              <option>Flexible — recommend best time</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-user"></i>Adults (18+)</label>
+            <div class="counter">
+              <button type="button" onclick="adjustPax('adults',-1)">−</button>
+              <span class="val" id="adultsVal">2</span>
+              <button type="button" onclick="adjustPax('adults',1)">+</button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-child"></i>Children (3–17)</label>
+            <div class="counter">
+              <button type="button" onclick="adjustPax('children',-1)">−</button>
+              <span class="val" id="childrenVal">0</span>
+              <button type="button" onclick="adjustPax('children',1)">+</button>
+            </div>
+          </div>
+          <div class="form-group full">
+            <label><i class="fas fa-bed"></i>Accommodation Style</label>
+            <select class="form-control" id="accomStyle">
+              <option value="budget">Budget — Camping &amp; Guesthouses (~$80/day pp)</option>
+              <option value="mid" selected>Mid-range — Comfortable Lodges (~$150/day pp)</option>
+              <option value="luxury">Luxury — Premium Safari Lodges (~$300/day pp)</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label><i class="fas fa-plane-arrival"></i>Need Airport Pickup?</label>
+            <select class="form-control" id="airportPickup">
+              <option value="yes">Yes — Entebbe International Airport (included free)</option>
+              <option value="no">No — I'll arrange my own transport</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="step-panel" id="step3">
+        <h3 class="step-title">Enhance your journey</h3>
+        <p class="step-desc">Optional add-ons to make your trip even more memorable. All can be changed later with your specialist.</p>
+        <div class="addon-grid">
+          <div class="addon" data-addon="photo" data-price="120">
+            <div class="check"><i class="fas fa-check"></i></div>
+            <div class="info">
+              <h5>Professional Photo Package</h5>
+              <p>Edited gallery of your trip</p>
+            </div>
+            <div class="price">+$120</div>
+          </div>
+          <div class="addon" data-addon="balloon" data-price="380">
+            <div class="check"><i class="fas fa-check"></i></div>
+            <div class="info">
+              <h5>Hot Air Balloon Safari</h5>
+              <p>Sunrise over the savannah</p>
+            </div>
+            <div class="price">+$380</div>
+          </div>
+          <div class="addon" data-addon="chimp" data-price="180">
+            <div class="check"><i class="fas fa-check"></i></div>
+            <div class="info">
+              <h5>Chimpanzee Tracking</h5>
+              <p>Kibale Forest add-on</p>
+            </div>
+            <div class="price">+$180</div>
+          </div>
+          <div class="addon" data-addon="spa" data-price="90">
+            <div class="check"><i class="fas fa-check"></i></div>
+            <div class="info">
+              <h5>Lodge Spa Treatment</h5>
+              <p>60-min massage after trek</p>
+            </div>
+            <div class="price">+$90</div>
+          </div>
+          <div class="addon" data-addon="private" data-price="250">
+            <div class="check"><i class="fas fa-check"></i></div>
+            <div class="info">
+              <h5>Private Guide &amp; Vehicle</h5>
+              <p>Upgrade from shared tour</p>
+            </div>
+            <div class="price">+$250</div>
+          </div>
+          <div class="addon" data-addon="donation" data-price="50">
+            <div class="check"><i class="fas fa-check"></i></div>
+            <div class="info">
+              <h5>Conservation Donation</h5>
+              <p>Support Bwindi community</p>
+            </div>
+            <div class="price">+$50</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="step-panel" id="step4">
+        <h3 class="step-title">Almost there!</h3>
+        <p class="step-desc">Review your itinerary and share your details. No payment required — we'll send a tailored quote as soon as possible.</p>
+        <div class="review-layout">
+          <div>
+            <div class="form-grid">
+              <div class="form-group">
+                <label><i class="fas fa-user"></i>Full Name</label>
+                <input type="text" class="form-control" id="custName" placeholder="Jane Doe">
+              </div>
+              <div class="form-group">
+                <label><i class="fas fa-envelope"></i>Email Address</label>
+                <input type="email" class="form-control" id="custEmail" placeholder="jane@email.com">
+              </div>
+              <div class="form-group">
+                <label><i class="fas fa-phone"></i>Phone (with country code)</label>
+                <input type="tel" class="form-control" id="custPhone" placeholder="+1 555 000 1234">
+              </div>
+              <div class="form-group">
+                <label><i class="fas fa-globe"></i>Country</label>
+                <input type="text" class="form-control" id="custCountry" placeholder="United States">
+              </div>
+              <div class="form-group full">
+                <label><i class="fas fa-comment-dots"></i>Special Requests (optional)</label>
+                <textarea class="form-control" id="custNotes" placeholder="Dietary needs, mobility considerations, special occasion, anything you'd like us to know..."></textarea>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="summary-card" id="summaryCard">
+              <h4><i class="fas fa-receipt" style="color:var(--gold)"></i> Trip Summary</h4>
+              <div id="summaryBody"></div>
+              <div class="guarantee">
+                <i class="fas fa-shield-halved"></i>
+                <span><b>No deposit now</b> — pay only after we confirm availability &amp; itinerary together.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wizard-foot" id="wizardFoot">
+      <div class="info"><i class="fas fa-lock"></i>Your information is secure &amp; never shared.</div>
+      <div style="display:flex;gap:10px">
+        <button class="wiz-btn back" id="backBtn" onclick="prevStep()" style="display:none"><i class="fas fa-arrow-left"></i> Back</button>
+        <button class="wiz-btn next" id="nextBtn" onclick="nextStep()">Continue <i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== WHY BOOK WITH US ============== -->
+<section id="why" class="fade-in">
+  <div class="container">
+    <div class="section-head">
+      
+      <h2 class="section-title">Why Book With Skesh Travels &amp; Tours</h2>
+      <p class="section-sub">We don't just sell tours — we craft journeys.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="ic"><i class="fas fa-map-marked-alt"></i></div>
+        <h4>Born-and-Raised Local Experts</h4>
+        <p>Our guides are Ugandans who know every trail, village, and hidden waterfall. You'll see Uganda through local eyes, not a guidebook.</p>
+      </div>
+      
+      <div class="why-card">
+        <div class="ic"><i class="fas fa-wand-magic-sparkles"></i></div>
+        <h4>100% Tailor-Made</h4>
+        <p>No cookie-cutter packages. Every itinerary is built around your interests, pace, and budget — refined together with your specialist.</p>
+      </div>
+      
+      
+      
+      
+      
+    </div>
+  </div>
+</section>
+
+<
+
+<!-- ============== FAQ ============== -->
+<section id="faq" class="fade-in">
+  <div class="container">
+    <div class="section-head">
+      
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-sub">Everything you need to know before booking. Don't see your question? Reach out — we love to help.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">How far in advance should I book a gorilla trek? <i class="fas fa-plus"></i></div>
+        <div class="faq-a">Gorilla permits are limited (only 8 per family per day) and sell out months in advance, especially during peak season (June–September &amp; December–February). We recommend booking 3–6 months ahead. We secure your permit the moment you confirm — no waiting, no disappointments.</div>
+      </div>
+      
+      <div class="faq-item">
+        <div class="faq-q">What's included in the tour price? <i class="fas fa-plus"></i></div>
+        <div class="faq-a">All park entry fees, gorilla/chimp permits, accommodation, meals as specified, ground transport in 4x4 safari vehicles, English-speaking guide, bottled water, and airport transfers. International flights, visa, and personal items are extra. Full breakdown provided in your quote.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do I need a visa for Uganda? <i class="fas fa-plus"></i></div>
+        <div class="faq-a">Yes — most nationalities need an East Africa Tourist Visa ($100 USD), valid for 90 days across Uganda, Kenya, and Rwanda. Apply online at visas.immigration.go.ug before arrival. We'll send detailed instructions with your booking confirmation.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is Uganda safe for tourists? <i class="fas fa-plus"></i></div>
+        <div class="faq-a">Uganda is one of the safest countries in East Africa for travelers. Crime against tourists is rare, and our guides are with you throughout. Standard travel precautions apply. The CDC recommends yellow fever vaccination (required for entry) and antimalarials. We share full health guidance before your trip.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What fitness level do I need for gorilla trekking? <i class="fas fa-plus"></i></div>
+        <div class="faq-a">Treks last 2–8 hours depending on gorilla location, through steep, muddy rainforest terrain. Moderate fitness is required — you should be comfortable hiking 3+ hours on uneven ground. Porters ($15/day) are available to carry your bag and lend a hand. We can also arrange easier, shorter treks for travelers with mobility concerns.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What payment methods do you accept? <i class="fas fa-plus"></i></div>
+        <div class="faq-a">Visa, Mastercard, bank transfer, and Mobile Money (MTN MoMo &amp; Airtel Money) for Ugandan residents. A 30% deposit secures your booking; the balance is due 14 days before departure. All payments are encrypted and secured.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ============== CTA ============== -->
+<section class="cta fade-in">
+  <h1>Still Dreaming About Uganda?</h1>
+  <p class="cta-text">Our specialists are 1 message away from crafting the journey of your lifetime.</p>
+  <a href="#wizard" class="hero-btn"><i class="fas fa-paper-plane"></i> &nbsp;Start Your Inquiry</a>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<section class="footer">
+  <img src="images/skesh-logo.webp" alt="Skesh Travels &amp; Tours logo" class="footer-logo">
+        <h4>About Skesh Travels &amp; Tours</h4>
+        <p class="footer-tagline">Sketch it. We arrange it.</p>
+  <p>Skesh Travels &amp; Tours is a Uganda-based tour operator specializing in authentic, responsible, and unforgettable journeys across the Pearl of Africa. From gorilla trekking to Nile adventures, we plan it with you.</p>
+  <div class="icons">
+    <i class="fab fa-facebook-f"></i>
+    <i class="fab fa-twitter"></i>
+    <i class="fab fa-instagram"></i>
+    <i class="fab fa-linkedin-in"></i>
+    <i class="fab fa-youtube"></i>
+  </div>
+  <p class="copyright">&copy; 2026 Skesh Travels &amp; Tours &middot; Sketch it. We arrange it.</p>
+</section>
+
+<!-- ============== TOAST ============== -->
+<div class="toast" id="toast"><i class="fas fa-circle-info"></i><span id="toastMsg"></span></div>
+
+<script>
+/* ===== Mobile menu ===== */
+var navLinks=document.getElementById("navLinks");
+function showMenu(){navLinks.style.right="0"}
+function hideMenu(){navLinks.style.right="-200px"}
+document.querySelectorAll('.nav-links ul li a').forEach(function(l){
+  l.addEventListener('click',function(){if(window.innerWidth<=700)hideMenu()})
+});
+
+/* ===== Fade-in observer ===== */
+var fadeEls=document.querySelectorAll('.fade-in');
+var obs=new IntersectionObserver(function(es){
+  es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('visible')})
+},{threshold:0.12});
+fadeEls.forEach(function(el){obs.observe(el)});
+
+/* ===== Quick search -> scroll to wizard ===== */
+function handleQuickSearch(){
+  var dest=document.getElementById('qsDest').value;
+  var pax=document.getElementById('qsPax').value;
+  var num=parseInt(pax)||2;
+  document.getElementById('adultsVal').textContent=num;
+  showToast('Searching packages... scroll down to see curated trips!');
+  document.getElementById('packages').scrollIntoView({behavior:'smooth'});
+  return false;
+}
+
+/* ===== Package filtering ===== */
+document.querySelectorAll('.filter-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('.filter-btn').forEach(function(b){b.classList.remove('active')});
+    btn.classList.add('active');
+    var f=btn.dataset.filter;
+    document.querySelectorAll('.pkg-card').forEach(function(c){
+      if(f==='all'||c.dataset.cat===f){
+        c.style.display='flex';
+        c.style.animation='fadeUp .4s ease';
+      }else{
+        c.style.display='none';
+      }
+    });
+  });
+});
+
+/* ===== Quick chip sync with filter ===== */
+document.querySelectorAll('.chip').forEach(function(chip,i){
+  chip.addEventListener('click',function(){
+    document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active')});
+    chip.classList.add('active');
+    var map=['all','gorilla','safari','adventure','gorilla','cultural'];
+    var f=map[i]||'all';
+    var btn=document.querySelector('.filter-btn[data-filter="'+f+'"]');
+    if(btn)btn.click();
+    document.getElementById('packages').scrollIntoView({behavior:'smooth'});
+  });
+});
+
+/* ===== Heart toggle ===== */
+document.querySelectorAll('.pkg-fav').forEach(function(h){
+  h.addEventListener('click',function(e){
+    e.preventDefault();e.stopPropagation();
+    var ic=h.querySelector('i');
+    if(ic.classList.contains('far')){
+      ic.classList.replace('far','fas');
+      h.style.color='#c0392b';
+      showToast('Added to your wishlist!');
+    }else{
+      ic.classList.replace('fas','far');
+      h.style.color='';
+    }
+  });
+});
+
+/* ===== Preselect trip type from package card ===== */
+function preselectTrip(cat){
+  var map={gorilla:'gorilla',safari:'safari',adventure:'adventure',cultural:'cultural'};
+  var t=map[cat];
+  if(t){
+    document.querySelectorAll('.trip-type').forEach(function(el){
+      el.classList.toggle('selected',el.dataset.trip===t);
+    });
+    if(!booking.tripType){
+      var el=document.querySelector('.trip-type[data-trip="'+t+'"]');
+      if(el){
+        booking.tripType=t;
+        booking.basePrice=parseInt(el.dataset.price);
+        booking.days=parseInt(el.dataset.days);
+      }
+    }
+  }
+}
+
+/* ===== Booking wizard ===== */
+var booking={
+  step:1,
+  tripType:null,
+  tripLabel:'',
+  basePrice:0,
+  days:0,
+  adults:2,
+  children:0,
+  accomStyle:'mid',
+  accomMultiplier:1,
+  addons:[],
+  addonsTotal:0
+};
+var accomMult={budget:0.7,mid:1,luxury:1.8};
+
+function selectTripType(el){
+  document.querySelectorAll('.trip-type').forEach(function(t){t.classList.remove('selected')});
+  el.classList.add('selected');
+  booking.tripType=el.dataset.trip;
+  booking.tripLabel=el.querySelector('h4').textContent;
+  booking.basePrice=parseInt(el.dataset.price);
+  booking.days=parseInt(el.dataset.days);
+}
+
+document.querySelectorAll('.trip-type').forEach(function(el){
+  el.addEventListener('click',function(){selectTripType(el)})
+});
+
+function adjustPax(type,delta){
+  var cur=booking[type];
+  var next=Math.max(type==='adults'?1:0,cur+delta);
+  booking[type]=next;
+  document.getElementById(type+'Val').textContent=next;
+}
+
+/* Addons */
+document.querySelectorAll('.addon').forEach(function(a){
+  a.addEventListener('click',function(){
+    a.classList.toggle('selected');
+    var id=a.dataset.addon;
+    var price=parseInt(a.dataset.price);
+    var idx=booking.addons.indexOf(id);
+    if(idx>-1){
+      booking.addons.splice(idx,1);
+      booking.addonsTotal-=price;
+    }else{
+      booking.addons.push(id);
+      booking.addonsTotal+=price;
+    }
+  });
+});
+
+/* Step nav */
+function updateProgress(){
+  var pct=((booking.step-1)/3)*100;
+  document.querySelector('.wizard-progress').style.setProperty('--p',pct+'%');
+  document.querySelectorAll('.step-dot').forEach(function(d){
+    var s=parseInt(d.dataset.step);
+    d.classList.toggle('active',s===booking.step);
+    d.classList.toggle('done',s<booking.step);
+    if(s<booking.step)d.querySelector('.num').innerHTML='<i class="fas fa-check"></i>';
+    else d.querySelector('.num').textContent=s;
+  });
+}
+
+function nextStep(){
+  if(booking.step===1 && !booking.tripType){
+    showToast('Please choose a trip type to continue.');return;
+  }
+  if(booking.step===2){
+    var sd=document.getElementById('startDate').value;
+    if(!sd){showToast('Please pick a preferred start date.');return}
+  }
+  if(booking.step===4){
+    if(!validateCustomerForm())return;
+    submitBooking();return;
+  }
+  if(booking.step<4){
+    booking.step++;
+    showStep();
+    updateProgress();
+    document.querySelector('.wizard-card').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+}
+
+function prevStep(){
+  if(booking.step>1){
+    booking.step--;
+    showStep();
+    updateProgress();
+  }
+}
+
+function showStep(){
+  document.querySelectorAll('.step-panel').forEach(function(p){p.classList.remove('active')});
+  document.getElementById('step'+booking.step).classList.add('active');
+  document.getElementById('backBtn').style.display=booking.step>1?'inline-flex':'none';
+  var nextBtn=document.getElementById('nextBtn');
+  if(booking.step===4){
+    nextBtn.innerHTML='Submit Inquiry <i class="fas fa-paper-plane"></i>';
+    nextBtn.classList.add('submit');
+    nextBtn.classList.remove('next');
+    renderSummary();
+  }else{
+    nextBtn.innerHTML='Continue <i class="fas fa-arrow-right"></i>';
+    nextBtn.classList.add('next');
+    nextBtn.classList.remove('submit');
+  }
+}
+
+function validateCustomerForm(){
+  var name=document.getElementById('custName').value.trim();
+  var email=document.getElementById('custEmail').value.trim();
+  var phone=document.getElementById('custPhone').value.trim();
+  if(!name){showToast('Please enter your name.');return false}
+  if(!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){showToast('Please enter a valid email address.');return false}
+  if(!phone){showToast('Please enter your phone number.');return false}
+  return true;
+}
+
+function renderSummary(){
+  booking.accomStyle=document.getElementById('accomStyle').value;
+  booking.accomMultiplier=accomMult[booking.accomStyle];
+  var adults=booking.adults;
+  var children=booking.children;
+  var childPrice=booking.basePrice*0.6;
+  var accomAdj=booking.basePrice*(booking.accomMultiplier-1);
+  var baseSubtotal=(booking.basePrice+accomAdj)*adults + childPrice*children;
+  var addonsSubtotal=booking.addonsTotal*Math.max(adults,1);
+  var total=baseSubtotal+addonsSubtotal;
+  var startDate=document.getElementById('startDate').value||'Flexible';
+  var flex=document.getElementById('dateFlex').value;
+  var accomLabel={budget:'Budget Camping & Guesthouses',mid:'Mid-range Comfortable Lodges',luxury:'Luxury Premium Safari Lodges'}[booking.accomStyle];
+  var tripNote = booking.tripType==='custom'?'<div style="padding:10px;background:#fffaf0;border:1px dashed var(--gold);border-radius:8px;font-size:12px;color:var(--ink-2);margin-top:8px"><i class="fas fa-info-circle" style="color:var(--gold)"></i> Custom journey — final price depends on your preferences. Our specialist will craft a tailored quote.</div>':'';
+
+  document.getElementById('summaryBody').innerHTML=
+    '<div class="summary-row"><span>Experience</span><span>'+(booking.tripLabel||'—')+'</span></div>'+
+    '<div class="summary-row"><span>Duration</span><span>'+(booking.days?booking.days+' days / '+(booking.days-1)+' nights':'Custom')+'</span></div>'+
+    '<div class="summary-row"><span>Start Date</span><span>'+startDate+'</span></div>'+
+    '<div class="summary-row"><span>Date Flexibility</span><span>'+flex+'</span></div>'+
+    '<div class="summary-row"><span>Adults</span><span>'+adults+'</span></div>'+
+    (children>0?'<div class="summary-row"><span>Children</span><span>'+children+'</span></div>':'')+
+    '<div class="summary-row"><span>Accommodation</span><span>'+accomLabel+'</span></div>'+
+    (booking.addons.length?'<div class="summary-row"><span>Add-ons</span><span>'+booking.addons.length+' selected</span></div>':'')+
+    tripNote+
+    (booking.tripType!=='custom'?
+      '<div class="summary-row"><span>Base (per adult)</span><span>$'+Math.round(booking.basePrice+accomAdj).toLocaleString()+'</span></div>'+
+      (children>0?'<div class="summary-row"><span>Children (40% off)</span><span>$'+Math.round(childPrice).toLocaleString()+'</span></div>':'')+
+      (booking.addonsTotal?'<div class="summary-row"><span>Add-ons total</span><span>+$'+booking.addonsTotal.toLocaleString()+'</span></div>':'')+
+      '<div class="summary-row total"><span>Estimated Total</span><span>$'+Math.round(total).toLocaleString()+'</span></div>':
+      '<div class="summary-row total"><span>Estimated</span><span>Tailored Quote</span></div>'
+    );
+}
+
+function submitBooking(){
+  var data={
+    tripType:booking.tripLabel,
+    days:booking.days,
+    startDate:document.getElementById('startDate').value,
+    dateFlex:document.getElementById('dateFlex').value,
+    adults:booking.adults,
+    children:booking.children,
+    accomStyle:document.getElementById('accomStyle').value,
+    airportPickup:document.getElementById('airportPickup').value,
+    addons:booking.addons,
+    name:document.getElementById('custName').value,
+    email:document.getElementById('custEmail').value,
+    phone:document.getElementById('custPhone').value,
+    country:document.getElementById('custCountry').value,
+    notes:document.getElementById('custNotes').value
+  };
+  console.log('Booking submitted:',data);
+
+  /* Hide steps, show success */
+  document.querySelectorAll('.step-panel').forEach(function(p){p.classList.remove('active')});
+  document.getElementById('wizardFoot').style.display='none';
+  document.getElementById('successMsg').classList.add('show');
+  document.querySelector('.wizard-card').scrollIntoView({behavior:'smooth',block:'center'});
+  showToast('Inquiry sent! Check your email for confirmation.');
+}
+
+function resetWizard(){
+  booking={step:1,tripType:null,tripLabel:'',basePrice:0,days:0,adults:2,children:0,accomStyle:'mid',accomMultiplier:1,addons:[],addonsTotal:0};
+  document.getElementById('adultsVal').textContent='2';
+  document.getElementById('childrenVal').textContent='0';
+  document.querySelectorAll('.trip-type,.addon').forEach(function(el){el.classList.remove('selected')});
+  document.querySelectorAll('.form-control').forEach(function(el){if(el.tagName==='INPUT'||el.tagName==='TEXTAREA')el.value=''});
+  document.getElementById('accomStyle').value='mid';
+  document.getElementById('airportPickup').value='yes';
+  document.getElementById('successMsg').classList.remove('show');
+  document.getElementById('wizardFoot').style.display='flex';
+  document.getElementById('step1').classList.add('active');
+  updateProgress();
+  var nb=document.getElementById('nextBtn');
+  nb.innerHTML='Continue <i class="fas fa-arrow-right"></i>';
+  nb.classList.add('next');nb.classList.remove('submit');
+}
+
+/* FAQ accordion */
+document.querySelectorAll('.faq-item').forEach(function(item){
+  item.querySelector('.faq-q').addEventListener('click',function(){
+    var isOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open')});
+    if(!isOpen)item.classList.add('open');
+  });
+});
+
+/* Toast */
+var toastTimer;
+function showToast(msg){
+  var t=document.getElementById('toast');
+  document.getElementById('toastMsg').textContent=msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(function(){t.classList.remove('show')},3200);
+}
+
+/* Init progress */
+updateProgress();
+
+/* Set min date = today */
+var today=new Date().toISOString().split('T')[0];
+document.getElementById('qsFrom').min=today;
+document.getElementById('qsTo').min=today;
+document.getElementById('startDate').min=today;
+</script>
+
+<a class="wa-float" href="https://wa.me/256776076215?text=Hello%20Skesh%20Travels%20%26%20Tours%2C%20I%27d%20like%20to%20plan%20a%20trip." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+</body>
+</html>

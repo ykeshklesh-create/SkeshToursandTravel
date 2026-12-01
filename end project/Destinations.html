@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations — Skesh Travels &amp; Tours | Explore the Pearl of Africa</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+    <style>
+        
+    </style>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER / HERO -->
+    <section class="Header dest-hero">
+        <div class="header-bg" style="background-image:url('images/bwindi  forest.jpg')"></div>
+        
+<nav>
+    <a href="index.html" class="logo-text"><img src="images/skesh-logo.webp" alt="Skesh Travels &amp; Tours – Sketch it. We arrange it"></a>
+
+    <div class="nav-links" id="navLinks">
+        <i class="far fa-times-circle"
+           onclick="hideMenu()"></i>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html" class="active">Destinations</a></li>
+            <li><a href="culture.html">Culture & Heritage</a></li>
+            <li><a href="book%20a%20trip.html">Book a Trip</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        
+    </div>
+
+    <i class="fas fa-bars"
+       onclick="showMenu()"></i>
+</nav>
+
+
+        <div class="text-box">
+            <h1>Uganda Destinations</h1>
+            <p>From misty gorilla forests and thundering falls to remote savannahs and alpine peaks — discover the landscapes that make Uganda the Pearl of Africa.</p>
+            <a href="#destinations" class="hero-btn">Explore Places</a>
+        </div>
+    </section>
+
+    <!-- REGIONS OVERVIEW -->
+    <section class="region-section fade-in">
+        <div style="text-align:center;max-width:760px;margin:0 auto 10px;">
+            <h2 class="section-title">Four Worlds in One Country</h2>
+            <p class="section-sub">Uganda packs extraordinary diversity into a compact area. Whether you crave primates, big game, adrenaline, or cultural immersion, there is a region that will stay with you forever.</p>
+        </div>
+
+        <div class="region-grid">
+            <div class="region-card">
+                <i class="fas fa-paw"></i>
+                <h3>Southwest Highlands</h3>
+                <p>Bwindi, Mgahinga, Lake Bunyonyi — the realm of mountain gorillas, crater lakes, and misty volcanic peaks.</p>
+            </div>
+            <div class="region-card">
+                <i class="fas fa-binoculars"></i>
+                <h3>Western Rift</h3>
+                <p>Queen Elizabeth, Kibale, Rwenzori — tree-climbing lions, chimpanzees, and the legendary Mountains of the Moon.</p>
+            </div>
+            <div class="region-card">
+                <i class="fas fa-water"></i>
+                <h3>North &amp; Nile</h3>
+                <p>Murchison Falls, Kidepo, Jinja — roaring waterfalls, remote wilderness, and the source of the world’s longest river.</p>
+            </div>
+            <div class="region-card">
+                <i class="fas fa-landmark"></i>
+                <h3>Central Heartland</h3>
+                <p>Kampala, Buganda Kingdom, Lake Victoria — vibrant cities, royal heritage, and the cultural pulse of the nation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN DESTINATIONS GRID -->
+    <section id="destinations" class="fade-in" style="padding:80px 0 60px;background:#fff;">
+        <div style="text-align:center;max-width:760px;margin:0 auto 40px;padding:0 6%;">
+            <h2 class="section-title">Handpicked Destinations</h2>
+            <p class="section-sub">Filter by interest or simply scroll — every place below can be woven into a custom itinerary with Skesh Travels &amp; Tours.</p>
+        </div>
+
+        <div class="dest-filter">
+            <button class="active" data-filter="all">All Places</button>
+            <button data-filter="gorilla">Gorillas &amp; Primates</button>
+            <button data-filter="safari">Wildlife Safaris</button>
+            <button data-filter="adventure">Adventure</button>
+            <button data-filter="nature">Lakes &amp; Mountains</button>
+            <button data-filter="culture">Culture</button>
+        </div>
+
+        <div class="dest-grid" id="destGrid">
+
+            <!-- Bwindi -->
+            <article class="dest-card" data-cat="gorilla">
+                <div class="dest-card-img">
+                    <img src="images/bwindi  forest.jpg" alt="Bwindi Impenetrable Forest">
+                    <span class="dest-badge">Iconic</span>
+                </div>
+                <div class="dest-card-body">
+                    <h3>Bwindi Impenetrable Forest</h3>
+                    <div class="dest-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Southwest</span>
+                        <span><i class="fas fa-clock"></i> 2–4 days</span>
+                    </div>
+                    <p>Home to nearly half the world’s remaining mountain gorillas. Trek through dense, misty rainforest for a once-in-a-lifetime hour with a gorilla family. Also offers Batwa cultural experiences and scenic lodge stays.</p>
+                    <div class="dest-card-foot">
+                        <div class="from-price">From <strong>$1,490</strong></div>
+                        <a href="book a trip.html#wizard">Plan Visit</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Murchison -->
+            <article class="dest-card" data-cat="safari">
+                <div class="dest-card-img">
+                    <img src="images/Murchion Falls.jpg" alt="Murchison Falls National Park">
+                    <span class="dest-badge">Best Seller</span>
+                </div>
+                <div class="dest-card-body">
+                    <h3>Murchison Falls National Park</h3>
+                    <div class="dest-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Northwest</span>
+                        <span><i class="fas fa-clock"></i> 3–5 days</span>
+                    </div>
+                    <p>Uganda’s largest park. Witness the Nile explode through an 8-metre gorge, cruise past hippos and crocs, and spot the Big Five on classic game drives. A perfect introduction to Ugandan safari.</p>
+                    <div class="dest-card-foot">
+                        <div class="from-price">From <strong>$980</strong></div>
+                        <a href="book a trip.html#wizard">Plan Visit</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Queen Elizabeth -->
+            <article class="dest-card" data-cat="safari">
+                <div class="dest-card-img">
+                    <img src="images/Queen Elizabeth.jpg" alt="Queen Elizabeth National Park">
+                    <span class="dest-badge">Wildlife</span>
+                </div>
+                <div class="dest-card-body">
+                    <h3>Queen Elizabeth National Park</h3>
+                    <div class="dest-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> West</span>
+                        <span><i class="fas fa-clock"></i> 3–5 days</span>
+                    </div>
+                    <p>Famous for tree-climbing lions in Ishasha, the Kazinga Channel boat safari, crater lakes, and chimpanzee tracking in Kyambura Gorge. One of Africa’s most biodiverse parks.</p>
+                    <div class="dest-card-foot">
+                        <div class="from-price">From <strong>$1,290</strong></div>
+                        <a href="book a trip.html#wizard">Plan Visit</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Kidepo -->
+            <article class="dest-card" data-cat="safari">
+                <div class="dest-card-img">
+                    <img src="images/kidepo.jpg" alt="Kidepo Valley National Park">
+                    <span class="dest-badge">Remote</span>
+                </div>
+                <div class="dest-card-body">
+                    <h3>Kidepo Valley National Park</h3>
+                    <div class="dest-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Far North</span>
+                        <span><i class="fas fa-clock"></i> 5–7 days</span>
+                    </div>
+                    <p>Uganda’s most remote and spectacular wilderness. Vast savannahs, dramatic rocky outcrops, cheetahs, large herds of buffalo, and authentic Karamojong cultural encounters. True off-the-beaten-path Africa.</p>
+                    <div class="dest-card-foot">
+                        <div class="from-price">From <strong>$2,180</strong></div>
+                        <a href="book a trip.html#wizard">Plan Visit</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Jinja / Nile -->
+            <article class="dest-card" data-cat="adventure">
+                <div class="dest-card-img">
+                    <img src="images/nile source.jpg" alt="Source of the Nile Jinja">
+                    <span class="dest-badge">Adrenaline</span>
+                </div>
+                <div class="dest-card-body">
+                    <h3>Jinja &amp; Source of the Nile</h3>
+                    <div class="dest-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> East</span>
+                        <span><i class="fas fa-clock"></i> 1–3 days</span>
+                    </div>
+                    <p>Stand at the source of the world’s longest river. Grade-5 white-water rafting, bungee jumping, kayaking, and riverside lodges make Jinja East Africa’s adventure capital.</p>
+                    <div class="dest-card-foot">
+                        <div class="from-price">From <strong>$420</strong></div>
+                        <a href="book a trip.html#wizard">Plan Visit</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Rwenzori -->
+            <article class="dest-card" data-cat="adventure nature">
+                <div class="dest-card-img">
+                    <img src="images/Rwenzori.jpg" alt="Rwenzori Mountains">
+                    <span class="dest-badge">Challenge</span>
+                </div>
+                <div class="dest-card-body">
+                    <h3>Rwenzori Mountains</h3>
+                    <div class="dest-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> West</span>
+                        <span><i class="fas fa-clock"></i> 6–9 days</span>
+                    </div>
+                    <p>The legendary “Mountains of the Moon.” Glacier-capped peaks, surreal alpine vegetation, and the chance to summit Margherita Peak (5,109 m) — Africa’s third-highest point.</p>
+                    <div class="dest-card-foot">
+                        <div class="from-price">From <strong>$1,890</strong></div>
+                        <a href="book a trip.html#wizard">Plan Visit</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Lake Bunyonyi -->
+            <article class="dest-card" data-cat="nature">
+                <div class="dest-card-img">
+                    <img src="images/Lake Bunyonyi.jpg" alt="Lake Bunyonyi">
+                    <span class="dest-badge">Scenic</span>
+                </div>
+                <div class="dest-card-body">
+                    <h3>Lake Bunyonyi</h3>
+                    <div class="dest-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Southwest</span>
+                        <span><i class="fas fa-clock"></i> 1–3 days</span>
+                    </div>
+                    <p>One of Africa’s deepest and most beautiful lakes. Twenty-nine islands, bilharzia-free swimming, dugout canoes, terraced hillsides, and a perfect place to unwind after gorilla trekking.</p>
+                    <div class="dest-card-foot">
+                        <div class="from-price">From <strong>$280</strong></div>
+                        <a href="book a trip.html#wizard">Plan Visit</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Kibale -->
+            <article class="dest-card" data-cat="gorilla">
+                <div class="dest-card-img">
+                    <img src="images/gorilla.jpg" alt="Kibale Forest">
+                    <span class="dest-badge">Primates</span>
+                </div>
+                <div class="dest-card-body">
+                    <h3>Kibale Forest National Park</h3>
+                    <div class="dest-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> West</span>
+                        <span><i class="fas fa-clock"></i> 2–3 days</span>
+                    </div>
+                    <p>Africa’s primate capital — home to 13 species including the largest population of chimpanzees. Combine chimp tracking with Bigodi Wetland walks and crater-lake landscapes.</p>
+                    <div class="dest-card-foot">
+                        <div class="from-price">From <strong>$650</strong></div>
+                        <a href="book a trip.html#wizard">Plan Visit</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Kasubi / Culture -->
+            <article class="dest-card" data-cat="culture">
+                <div class="dest-card-img">
+                    <img src="images/KASUBI TOMBS.jpg" alt="Kasubi Tombs">
+                    <span class="dest-badge">UNESCO</span>
+                </div>
+                <div class="dest-card-body">
+                    <h3>Kasubi Tombs &amp; Buganda</h3>
+                    <div class="dest-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Kampala</span>
+                        <span><i class="fas fa-clock"></i> Half–full day</span>
+                    </div>
+                    <p>The UNESCO-listed royal burial grounds of the Buganda kings — a masterpiece of organic architecture. Pair with a visit to the Kabaka’s Palace, markets, and traditional performances.</p>
+                    <div class="dest-card-foot">
+                        <div class="from-price">From <strong>$120</strong></div>
+                        <a href="book a trip.html#wizard">Plan Visit</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Lake Mburo -->
+            <article class="dest-card" data-cat="safari nature">
+                <div class="dest-card-img">
+                    <img src="images/Queen Elizabeth.jpg" alt="Lake Mburo National Park">
+                    <span class="dest-badge">Compact</span>
+                </div>
+                <div class="dest-card-body">
+                    <h3>Lake Mburo National Park</h3>
+                    <div class="dest-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Southwest</span>
+                        <span><i class="fas fa-clock"></i> 1–2 days</span>
+                    </div>
+                    <p>The nearest park to Kampala. Famous for zebra, impala, eland, and walking safaris. Ideal for a short safari add-on or a peaceful stop between the capital and the southwest.</p>
+                    <div class="dest-card-foot">
+                        <div class="from-price">From <strong>$380</strong></div>
+                        <a href="book a trip.html#wizard">Plan Visit</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- HIGHLIGHT STRIP -->
+    <section class="dest-highlight fade-in">
+        <h2>Not Sure Where to Start?</h2>
+        <p>Tell us your travel style, preferred dates, and must-see experiences. Our local specialists will design a seamless itinerary that links the perfect destinations together — with no cookie-cutter packages.</p>
+        <a href="book a trip.html#wizard" class="hero-btn">Build My Custom Trip</a>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta fade-in">
+        <h1>Ready to Explore Uganda?</h1>
+        <p>From gorilla forests to remote savannahs — let’s craft the journey that matches your dream.</p>
+        <a href="book a trip.html" class="hero-btn">Book a Trip</a>
+    </section>
+
+    <!-- FOOTER -->
+    <section class="footer">
+        <img src="images/skesh-logo.webp" alt="Skesh Travels &amp; Tours logo" class="footer-logo">
+        <h4>About Skesh Travels &amp; Tours</h4>
+        <p class="footer-tagline">Sketch it. We arrange it.</p>
+        <p>Skesh Travels &amp; Tours is a Uganda-based tour operator specializing in authentic, responsible, and unforgettable journeys across the Pearl of Africa. From gorilla trekking to Nile adventures, we plan it with you.</p>
+        <div class="icons">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin-in"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+        <p class="copyright">&copy; 2026 Skesh Travels &amp; Tours &middot; Sketch it. We arrange it.</p>
+    </section>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        var navLinks = document.getElementById("pagetitle");
+
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+        function hideMenu() {
+            navLinks.style.right = "-200px";
+        }
+
+        // Fade-in
+        var fadeEls = document.querySelectorAll('.fade-in');
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.12 });
+        fadeEls.forEach(function(el) { observer.observe(el); });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.page-title ul li a').forEach(function(link) {
+            link.addEventListener('click', function() {
+                if (window.innerWidth <= 700) hideMenu();
+            });
+        });
+
+        // Destination filter
+        document.querySelectorAll('.dest-filter button').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.dest-filter button').forEach(function(b) {
+                    b.classList.remove('active');
+                });
+                btn.classList.add('active');
+                var filter = btn.getAttribute('data-filter');
+                document.querySelectorAll('.dest-card').forEach(function(card) {
+                    var cats = card.getAttribute('data-cat') || '';
+                    if (filter === 'all' || cats.indexOf(filter) !== -1) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+
+<a class="wa-float" href="https://wa.me/256776076215?text=Hello%20Skesh%20Travels%20%26%20Tours%2C%20I%27d%20like%20to%20plan%20a%20trip." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+</body>
+</html>

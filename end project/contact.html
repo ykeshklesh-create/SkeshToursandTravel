@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — Skesh Travels &amp; Tours | Pearl of Africa Travel Specialists</title>
+     <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER / HERO -->
+    <section class="Header">
+        <div class="header-bg" style="background-image:url('images/Lake Bunyonyi.jpg')"></div>
+        
+<nav>
+    <a href="index.html" class="logo-text"><img src="images/skesh-logo.webp" alt="Skesh Travels &amp; Tours – Sketch it. We arrange it"></a>
+
+    <div class="nav-links" id="navLinks">
+        <i class="far fa-times-circle"
+           onclick="hideMenu()"></i>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="culture.html">Culture & Heritage</a></li>
+            <li><a href="book%20a%20trip.html">Book a Trip</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        
+    </div>
+
+    <i class="fas fa-bars"
+       onclick="showMenu()"></i>
+</nav>
+
+
+        <div class="text-box">
+            <h1>Get In Touch</h1>
+            <p>Have a question, a dream itinerary, or just want to say hello?<br>We'd love to hear from you.</p>
+            <a href="#contact-form" class="hero-btn">Send a Message</a>
+        </div>
+    </section>
+
+    <!-- CONTACT METHODS -->
+    <section class="methods-section fade-in">
+        <h1 class="section-title">Reach Us, Your Way</h1>
+        <p class="section-sub">Whether you prefer a quick call, an email — our team is ready to help plan your Ugandan adventure.</p>
+
+        <div class="methods-row">
+            <div class="method-col"><div class="icon-circle"><i class="fab fa-whatsapp"></i></div><h4>WhatsApp</h4><p><a href="https://wa.me/256776076215" target="_blank" rel="noopener">+256 776 076 215</a></p></div>
+            <div class="method-col">
+                <div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+                <h4>Call Us</h4>
+                <p><a href="tel:+256776076215">+256 776 076 215</a><br><a href="tel:+256701856226">+256 701 856 226</a></p>
+            </div>
+            <div class="method-col">
+                <div class="icon-circle"><i class="fas fa-envelope"></i></div>
+                <h4>Email Us</h4>
+                <p><a href="mailto:wycliffjoesph@gmail.com">wycliffjoesph@gmail.com</a></p>
+            </div>
+            
+            
+        </div>
+    </section>
+
+    <!-- CONTACT FORM + INFO -->
+    <section class="contact-section fade-in" id="contact-form">
+        <h1 class="section-title">Send Us a Message</h1>
+        <p class="section-sub">Tell us a little about your dream trip — our travel specialists will get back to you as soon as possible with a tailored plan.</p>
+
+        <div class="contact-row">
+            <!-- FORM -->
+            <div class="form-wrap">
+                <span class="tag">Inquiry Form</span>
+                <h2>Plan Your Pearl of Africa Journey</h2>
+                <p>Fill in the details below and one of our Uganda specialists will craft a personalized itinerary for you.</p>
+
+                <form id="contactForm" onsubmit="return handleSubmit(event)">
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="fname">First Name</label>
+                            <input type="text" id="fname" name="fname" placeholder="Jane" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lname">Last Name</label>
+                            <input type="text" id="lname" name="lname" placeholder="Mukasa" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="jane@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone (with country code)</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+1 555 000 0000">
+                        </div>
+                    </div>
+
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="interest">Travel Interest</label>
+                            <select id="interest" name="interest" required>
+                                <option value="">Select an experience…</option>
+                                <option>Gorilla Trekking</option>
+                                <option>Wildlife Safari</option>
+                                <option>Adventure / Nile Tours</option>
+                                <option>Cultural Experience</option>
+                                <option>Custom / Multiple</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="travelers">Number of Travelers</label>
+                            <select id="travelers" name="travelers">
+                                <option value="">Select…</option>
+                                <option>1 traveler</option>
+                                <option>2 travelers</option>
+                                <option>3 – 5 travelers</option>
+                                <option>6+ travelers (group)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" placeholder="Tell us about your dream trip — preferred dates, interests, budget range, or anything else you'd like us to know." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                    <p id="formStatus" style="margin-top:16px;font-size:0.92rem;color:var(--primary-light);font-weight:500;"></p>
+                </form>
+            </div>
+
+           
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta fade-in">
+        <h1>Still Have Questions?</h1>
+        <p>Our travel specialists are one message away — let's start planning your Pearl of Africa adventure.</p>
+        <a href="#contact-form" class="hero-btn">Start Planning</a>
+    </section>
+
+    <!-- FOOTER -->
+    <section class="footer">
+        <img src="images/skesh-logo.webp" alt="Skesh Travels &amp; Tours logo" class="footer-logo">
+        <h4>About Skesh Travels &amp; Tours</h4>
+        <p class="footer-tagline">Sketch it. We arrange it.</p>
+        <p>Skesh Travels &amp; Tours is a Uganda-based tour operator specializing in authentic, responsible, and unforgettable journeys across the Pearl of Africa. From gorilla trekking to Nile adventures, we plan it with you.</p>
+        <div class="icons">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin-in"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+        <p class="copyright">&copy; 2026 Skesh Travels &amp; Tours &middot; Sketch it. We arrange it.</p>
+    </section>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        var navLinks = document.getElementById("navLinks");
+
+        function showMenu() { navLinks.style.right = "0"; }
+        function hideMenu() { navLinks.style.right = "-200px"; }
+
+        // Scroll fade-in animation
+        var fadeEls = document.querySelectorAll('.fade-in');
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.15 });
+
+        fadeEls.forEach(function(el) { observer.observe(el); });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.nav-links ul li a').forEach(function(link) {
+            link.addEventListener('click', function() {
+                if (window.innerWidth <= 700) { hideMenu(); }
+            });
+        });
+
+        // FAQ accordion
+        function toggleFaq(el) {
+            var item = el.parentElement;
+            var isOpen = item.classList.contains('open');
+            // close all
+            document.querySelectorAll('.faq-item').forEach(function(f) { f.classList.remove('open'); });
+            // open clicked if it was closed
+            if (!isOpen) { item.classList.add('open'); }
+        }
+
+        // Form handler (front-end demo — wire up to backend/email as needed)
+        function handleSubmit(e) {
+            e.preventDefault();
+            var f = document.getElementById('contactForm'), body = [];
+            Array.prototype.forEach.call(f.elements, function (el) {
+                if (el.value && el.tagName !== 'BUTTON') body.push((el.id || el.name) + ': ' + el.value);
+            });
+            document.getElementById('formStatus').textContent = 'Opening your email app to send the message...';
+            window.location.href = 'mailto:wycliffjoesph@gmail.com?subject=' + encodeURIComponent('Trip inquiry - Skesh Travels & Tours') + '&body=' + encodeURIComponent(body.join('
+'));
+            return false;
+        }
+    </script>
+
+<a class="wa-float" href="https://wa.me/256776076215?text=Hello%20Skesh%20Travels%20%26%20Tours%2C%20I%27d%20like%20to%20plan%20a%20trip." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+</body>
+</html>
